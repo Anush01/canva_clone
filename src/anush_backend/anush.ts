@@ -1,0 +1,1 @@
+const anushname = 'anush';
